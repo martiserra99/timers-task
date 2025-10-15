@@ -39,7 +39,7 @@
       </li>
     </ul>
     <ButtonLink to="/timers/new" variant="primary" size="normal" class="w-full">
-      Hello
+      Create new timer
     </ButtonLink>
   </Card>
 </template>
