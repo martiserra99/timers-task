@@ -1,9 +1,13 @@
 <template>
   <Card>
-    <h2 class="mb-2 text-center text-3xl font-medium text-neutral-900">
+    <h2
+      class="mb-2 text-center text-3xl font-medium text-neutral-900 dark:text-white"
+    >
       Create timer
     </h2>
-    <p class="mb-5 text-center text-base font-medium text-neutral-500">
+    <p
+      class="mb-5 text-center text-base font-medium text-neutral-500 dark:text-neutral-400"
+    >
       Introduce the name and the duration.
     </p>
     <form class="flex flex-col gap-5">
@@ -12,14 +16,14 @@
         id="name"
         type="text"
         placeholder="Enter the name"
-        error="Something wrong"
+        :error="undefined"
       />
       <Input
         label="Minutes"
         id="minutes"
         type="number"
         placeholder="Enter the minutes"
-        error="Something wrong"
+        :error="undefined"
       />
       <Button
         as="button"
