@@ -59,6 +59,10 @@ import { ArrowLeft } from "lucide-vue-next";
 
 import type { Timer } from "~/types/timer";
 
+definePageMeta({
+  middleware: "timer-exists",
+});
+
 const route = useRoute();
 
 const { id } = route.params;
