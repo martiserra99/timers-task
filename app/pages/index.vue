@@ -11,6 +11,7 @@
     <ul v-else class="flex flex-col gap-5">
       <li
         v-for="timer in timers"
+        :key="timer.id"
         class="flex flex-col gap-5 rounded-2xl border border-neutral-200 bg-white p-5 dark:border-neutral-700 dark:bg-neutral-800"
       >
         <div class="flex flex-col gap-3">
