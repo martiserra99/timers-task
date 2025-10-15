@@ -7,7 +7,7 @@
 </template>
 
 <script setup lang="ts">
-import { useCounterStore } from "~/pinia/counter";
+import { storeToRefs } from "pinia";
 
 const counter = useCounterStore();
 
