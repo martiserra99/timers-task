@@ -1,6 +1,6 @@
 <template>
   <div>
-    <Counter />
+    <Counter name="Marti" />
     <Increment />
   </div>
 </template>
