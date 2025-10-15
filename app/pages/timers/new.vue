@@ -27,13 +27,15 @@
         placeholder="Enter the minutes"
         :error="undefined"
       />
-      <Button
-        as="button"
-        type="submit"
-        variant="primary"
-        size="normal"
-        class="w-full"
-      >
+      <Input
+        v-model="seconds"
+        label="Seconds"
+        id="seconds"
+        type="number"
+        placeholder="Enter the seconds"
+        :error="undefined"
+      />
+      <Button type="submit" variant="primary" size="normal" class="w-full">
         Create
       </Button>
       <ButtonLink to="/" variant="secondary" size="normal" class="w-full">
@@ -51,10 +53,11 @@ const { insert } = useTimersStore();
 const router = useRouter();
 
 const name = ref("");
-const minutes = ref(0);
+const minutes = ref("");
+const seconds = ref("");
 
 function submit() {
-  const id = insert(name.value, minutes.value * 60);
+  const id = insert(name.value, +minutes.value * 60 + +seconds.value);
   router.push(`/timers/${id}`);
 }
 </script>

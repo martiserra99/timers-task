@@ -43,7 +43,7 @@ export const useTimersStore = defineStore("timers", () => {
       stop();
     }
     delete object.value[id];
-    sorted.value = sorted.value.filter((i) => i === id);
+    sorted.value = sorted.value.filter((i) => i !== id);
   }
 
   function start(id: string) {

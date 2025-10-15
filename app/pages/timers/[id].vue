@@ -21,25 +21,17 @@
     <div class="flex items-center justify-center gap-5">
       <Button
         @click="start(timer.id)"
-        as="button"
         variant="secondary"
         size="normal"
         class="w-full"
       >
         Start
       </Button>
-      <Button
-        @click="stop()"
-        as="button"
-        variant="secondary"
-        size="normal"
-        class="w-full"
-      >
+      <Button @click="stop()" variant="secondary" size="normal" class="w-full">
         Stop
       </Button>
       <Button
         @click="restart(timer.id)"
-        as="button"
         variant="secondary"
         size="normal"
         class="w-full"

@@ -34,9 +34,9 @@
               >
                 <Eye />
               </ButtonLink>
-              <ButtonLink as="button" variant="secondary" size="icon">
+              <Button @click="remove(timer.id)" variant="secondary" size="icon">
                 <Trash />
-              </ButtonLink>
+              </Button>
             </div>
           </div>
         </div>
@@ -59,4 +59,6 @@ import { Eye, Trash } from "lucide-vue-next";
 const store = useTimersStore();
 
 const { timers } = storeToRefs(store);
+
+const { remove } = store;
 </script>
