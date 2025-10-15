@@ -17,8 +17,10 @@
 </template>
 
 <script setup lang="ts">
+import type { Status } from "~/types/timer";
+
 interface Props {
-  status: "active" | "stopped" | "finished";
+  status: Status;
 }
 
 defineProps<Props>();

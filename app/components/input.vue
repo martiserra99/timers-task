@@ -1,15 +1,3 @@
-<script setup lang="ts">
-interface Props {
-  label: string;
-  id: string;
-  type: string;
-  placeholder: string;
-  error: string | undefined;
-}
-
-defineProps<Props>();
-</script>
-
 <template>
   <div>
     <label
@@ -19,6 +7,7 @@ defineProps<Props>();
       {{ label }}
     </label>
     <input
+      v-model="model"
       :id="id"
       :type="type"
       :placeholder="placeholder"
@@ -33,3 +22,17 @@ defineProps<Props>();
     </p>
   </div>
 </template>
+
+<script setup lang="ts">
+interface Props {
+  label: string;
+  id: string;
+  type: string;
+  placeholder: string;
+  error: string | undefined;
+}
+
+defineProps<Props>();
+
+const model = defineModel();
+</script>

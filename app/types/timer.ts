@@ -1,6 +1,9 @@
 export interface Timer {
   id: string;
   name: string;
-  initial: number;
-  remaining: number;
+  status: Status;
+  initial: string;
+  remaining: string;
 }
+
+export type Status = "active" | "stopped" | "finished";

@@ -10,8 +10,9 @@
     >
       Introduce the name and the duration.
     </p>
-    <form class="flex flex-col gap-5">
+    <form @submit.prevent="submit" class="flex flex-col gap-5">
       <Input
+        v-model="name"
         label="Name"
         id="name"
         type="text"
@@ -19,6 +20,7 @@
         :error="undefined"
       />
       <Input
+        v-model="minutes"
         label="Minutes"
         id="minutes"
         type="number"
@@ -44,4 +46,15 @@
 
 <script setup lang="ts">
 import { ArrowLeft } from "lucide-vue-next";
+
+const { insert } = useTimersStore();
+const router = useRouter();
+
+const name = ref("");
+const minutes = ref(0);
+
+function submit() {
+  const id = insert(name.value, minutes.value * 60);
+  router.push(`/timers/${id}`);
+}
 </script>
