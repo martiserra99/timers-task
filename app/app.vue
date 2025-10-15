@@ -1,12 +1,17 @@
 <template>
   <div>
-    <h1 class="text-2xl font-bold">{{ text }}</h1>
-    <button @click="changeText('Goobye')">Change text</button>
+    <p class="text-4xl font-bold">{{ count }}</p>
+    <p class="text-2xl font-bold">{{ doubleCount }}</p>
+    <button @click="increment()">Increment</button>
   </div>
 </template>
 
 <script setup lang="ts">
-import { useText } from "~/composables/use-text";
+import { useCounterStore } from "~/pinia/counter";
 
-const { text, changeText } = useText("Hello");
+const counter = useCounterStore();
+
+const { count, doubleCount } = storeToRefs(counter);
+
+const { increment } = counter;
 </script>
