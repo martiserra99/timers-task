@@ -1,0 +1,6 @@
+{
+  "quoteProps": "consistent",
+  "plugins": ["prettier-plugin-tailwindcss"],
+  "tailwindStylesheet": "./app/assets/css/main.css",
+  "tailwindFunctions": ["cva"]
+}
