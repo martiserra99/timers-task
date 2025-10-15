@@ -6,9 +6,7 @@
 </template>
 
 <script setup lang="ts">
-const text = ref("Hello world");
+import { useText } from "~/composables/use-text";
 
-const changeText = (newText: string) => {
-  text.value = newText;
-};
+const { text, changeText } = useText("Hello");
 </script>
