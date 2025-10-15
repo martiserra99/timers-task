@@ -8,11 +8,11 @@ export const buttonVariants = cva(
         primary:
           "bg-indigo-500 text-white hover:bg-indigo-600 focus-visible:bg-indigo-600 active:bg-indigo-700",
         secondary:
-          "border border-neutral-200 bg-white text-neutral-950 hover:bg-neutral-50 focus-visible:bg-neutral-50 active:bg-neutral-100",
+          "border border-neutral-200 bg-white text-neutral-950 hover:bg-neutral-50 focus-visible:bg-neutral-50 active:bg-neutral-100 dark:border-neutral-600 dark:bg-neutral-700 dark:text-white dark:hover:bg-neutral-600 dark:focus-visible:bg-neutral-600",
       },
       size: {
         normal: "h-12 px-6",
-        icon: "size-10 [&_svg]:size-5 [&_svg]:stroke-neutral-900",
+        icon: "size-10 [&_svg]:size-5 [&_svg]:stroke-neutral-900 dark:[&_svg]:stroke-white",
       },
     },
   },
