@@ -1,6 +1,5 @@
 <template>
-  <div>
-    <Counter name="Marti" />
-    <Increment />
-  </div>
+  <NuxtLayout>
+    <NuxtPage />
+  </NuxtLayout>
 </template>
