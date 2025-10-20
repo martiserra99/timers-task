@@ -11,5 +11,9 @@ export default defineNuxtConfig({
   modules: ["@pinia/nuxt"],
   app: {
     pageTransition: { name: "page", mode: "out-in" },
+    head: {
+      title: "Timers Task",
+      meta: [{ name: "description", content: "This is the timers task." }],
+    },
   },
 });
